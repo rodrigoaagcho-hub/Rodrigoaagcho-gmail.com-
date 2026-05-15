@@ -1,0 +1,11 @@
+{
+  "name": "Notewise AI",
+  "description": "Infinite digital notebook with AI handwriting recognition, floating window multitasking, and integrated research tools.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
